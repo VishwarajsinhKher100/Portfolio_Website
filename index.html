@@ -1,189 +1,136 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0b1020">
-    <meta name="description"
-        content="Vishwarajsinh is an early-career AI and machine learning engineer with hands-on internship experience in data science and model development.">
-    <title>Vishwarajsinh | AI &amp; Machine Learning Engineer</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101412">
+    <meta name="description" content="Vishwarajsinh Kher is an AI/ML Engineer focused on generative AI, LLMs, RAG systems, and full-stack AI applications.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vishwarajsinh Kher — AI Engineer">
+    <meta property="og:description" content="Applied AI projects built with retrieval, evaluation, and guarded workflows in mind.">
+    <title>Vishwarajsinh Kher — Entry-Level AI Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="data/portfolio.js" defer></script>
     <script src="script.js" defer></script>
 </head>
-
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <nav class="nav container" aria-label="Main navigation">
-            <a class="brand" href="#home" aria-label="Vishwarajsinh home">
-                <span class="brand-mark">V</span>
-                <span>Vishwarajsinh<span class="brand-period">.</span></span>
-            </a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"
-                aria-label="Open navigation menu">
-                <span></span>
-                <span></span>
-            </button>
+            <a class="brand" href="#home" aria-label="Vishwarajsinh Kher, home"><span class="brand-mark">V</span><span>Vishwarajsinh Kher<span class="accent">.</span></span></a>
+            <div class="nav-controls">
+                <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">◐ <span>Theme</span></button>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span><span></span></button>
+            </div>
             <ul class="nav-links" id="primary-navigation">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a class="nav-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="hero section-shell" id="home">
+    <main id="main">
+        <section class="hero section-shell" id="home" aria-labelledby="hero-title">
             <div class="hero-copy">
-                <p class="eyebrow"><span class="status-dot"></span> Open to entry-level opportunities</p>
-                <h1>Curious mind.<br><span>Practical AI.</span></h1>
-                <p class="hero-intro">
-                    Hi, I'm <strong>Vishwarajsinh</strong> — an early-career AI and machine learning engineer
-                    who enjoys turning data into useful, measurable insights.
-                </p>
+                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span id="availability"></span></p>
+                <p class="hero-kicker">AI ENGINEERING <span>/</span> APPLIED ML</p>
+                <h1 id="hero-title">Building AI that can <span>show its work.</span></h1>
+                <p class="hero-intro" id="hero-intro"></p>
+                <p class="hero-meta" id="hero-meta"></p>
                 <div class="hero-actions">
-                    <a class="button button-primary" href="#experience">Explore my experience <span
-                            aria-hidden="true">↓</span></a>
-                    <a class="button button-secondary" href="https://github.com/VishwarajsinhKher100"
-                        target="_blank" rel="noopener noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
+                    <a class="button button-primary" href="#projects">Explore AI projects <span aria-hidden="true">↓</span></a>
+                    <a class="button button-secondary" href="resume/AI%20Engineer.pdf" target="_blank" rel="noopener noreferrer">View resume <span aria-hidden="true">↗</span></a>
                 </div>
-                <div class="hero-focus">
-                    <span>Currently focused on</span>
-                    <strong>Machine Learning <i></i> Data Science <i></i> Applied AI</strong>
-                </div>
+                <ul class="social-links" id="hero-social" aria-label="Profile links"></ul>
             </div>
-            <div class="hero-visual">
-                <div class="portrait-frame">
-                    <img src="images/bg2.png" alt="Portrait of Vishwarajsinh" class="portrait">
-                    <div class="portrait-caption">
-                        <span class="caption-icon" aria-hidden="true">✳</span>
-                        <span><strong>AI &amp; ML</strong><small>Engineer in the making</small></span>
-                    </div>
-                </div>
-                <span class="orbit orbit-one" aria-hidden="true"></span>
-                <span class="orbit orbit-two" aria-hidden="true"></span>
-                <span class="visual-label" aria-hidden="true">BUILD · LEARN · ITERATE</span>
-            </div>
-            <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+            <aside class="hero-panel" aria-label="Engineering focus">
+                <div class="panel-topline"><span>WORKING PRINCIPLES</span><span>01 — 04</span></div>
+                <ol class="principles">
+                    <li><span>01</span><div><strong>Ground answers</strong><small>Trace outputs to source evidence.</small></div></li>
+                    <li><span>02</span><div><strong>Measure behavior</strong><small>Inspect failures, not just averages.</small></div></li>
+                    <li><span>03</span><div><strong>Guard actions</strong><small>Keep people in the loop when risk rises.</small></div></li>
+                    <li><span>04</span><div><strong>Mind the budget</strong><small>Make latency and token costs visible.</small></div></li>
+                </ol>
+                <p class="panel-foot"><span aria-hidden="true">↳</span> Practical systems over impressive demos.</p>
+            </aside>
+            <a class="scroll-cue" href="#projects"><span aria-hidden="true"></span> Selected work</a>
         </section>
 
-        <section class="about section-shell section-pad" id="about">
-            <div class="section-heading">
-                <p class="eyebrow">A little about me</p>
-                <h2>Making data <span>make sense.</span></h2>
-            </div>
-            <div class="about-content">
-                <p class="about-lead">
-                    I bring a hands-on foundation in data science and machine learning, built through internships
-                    and practical project work.
-                </p>
-                <div class="about-detail">
-                    <p>
-                        From preparing raw datasets to training and evaluating models, I enjoy the full process of
-                        solving a problem with data. I’m keen to keep learning, contribute to a collaborative team,
-                        and grow into an engineer who builds thoughtful, reliable AI solutions.
-                    </p>
-                    <a class="text-link" href="#contact">A role in mind? Let's talk <span aria-hidden="true">↗</span></a>
-                </div>
-            </div>
-        </section>
-
-        <section class="experience section-pad" id="experience">
+        <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
             <div class="section-shell">
-                <div class="section-heading experience-heading">
-                    <div>
-                        <p class="eyebrow">Learning by doing</p>
-                        <h2>Experience<span class="brand-period">.</span></h2>
+                <div class="section-heading projects-heading">
+                <div><p class="eyebrow">Selected work <span class="section-index">01 / 04</span></p><h2 id="projects-title">AI systems, <span>under the hood.</span></h2></div>
+                <p class="heading-note">Two documented projects focused on retrieval quality and guarded AI workflows.</p>
+                </div>
+                <div class="filter-row">
+                    <div class="filters" role="group" aria-label="Filter projects by domain">
+                        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>02</span></button>
+                        <button class="filter-button" type="button" data-filter="rag-agents" aria-pressed="false">RAG &amp; Agents</button>
+                        <button class="filter-button" type="button" data-filter="fine-tuning-ml" aria-pressed="false">Fine-tuning &amp; ML</button>
+                        <button class="filter-button" type="button" data-filter="full-stack-ai" aria-pressed="false">Full-stack AI</button>
                     </div>
-                    <p class="heading-note">Three internships. One growing toolkit.</p>
+                    <p class="results-count" id="project-count" aria-live="polite"></p>
                 </div>
-                <div class="experience-grid">
-                    <article class="experience-card">
-                        <div class="card-topline"><span>01 / DATA</span><span class="card-icon" aria-hidden="true">↗</span></div>
-                        <p class="role-date">Aug 2025 — Sep 2025</p>
-                        <h3>Data Science Intern</h3>
-                        <p class="role-summary">
-                            Worked on data analytics and machine learning tasks, including preprocessing,
-                            visualization, predictive modeling, and evaluating model performance.
-                        </p>
-                        <div class="tag-list" aria-label="Areas of work">
-                            <span>Data analytics</span><span>Visualization</span><span>Predictive modeling</span>
-                        </div>
-                    </article>
-                    <article class="experience-card">
-                        <div class="card-topline"><span>02 / AI</span><span class="card-icon" aria-hidden="true">✳</span></div>
-                        <p class="role-date">Sep 2025 — Oct 2025</p>
-                        <h3>Artificial Intelligence Intern</h3>
-                        <p class="role-summary">
-                            Contributed to AI-focused project work in a hybrid team, applying newly acquired
-                            technical knowledge to practical use cases under project-head guidance.
-                        </p>
-                        <div class="tag-list" aria-label="Areas of work">
-                            <span>Applied AI</span><span>Project work</span><span>Team collaboration</span>
-                        </div>
-                    </article>
-                    <article class="experience-card">
-                        <div class="card-topline"><span>03 / ML</span><span class="card-icon" aria-hidden="true">⌁</span></div>
-                        <p class="role-date">Jan 2026 — Apr 2026</p>
-                        <h3>Machine Learning Intern</h3>
-                        <p class="role-summary">
-                            Prepared datasets, engineered features, and built regression models with Python
-                            tools. Evaluated results using MAE, MSE, RMSE, and R², then shared findings with the team.
-                        </p>
-                        <div class="tag-list" aria-label="Tools and methods">
-                            <span>Python</span><span>Scikit-learn</span><span>Model evaluation</span>
-                        </div>
-                    </article>
-                </div>
+                <div class="project-grid" id="project-list"></div>
+                <p class="empty-projects" id="empty-projects" hidden>No projects in this domain yet. Add a verified project entry in <code>data/portfolio.js</code>.</p>
             </div>
         </section>
 
-        <section class="skills section-shell section-pad" id="skills">
-            <div class="skills-copy">
-                <p class="eyebrow">Tools &amp; foundations</p>
-                <h2>My working<br><span>toolkit.</span></h2>
-                <p>A growing set of practical skills for exploring data, building models, and communicating results.</p>
-            </div>
-            <div class="skills-list">
-                <span>Python</span>
-                <span>Pandas</span>
-                <span>NumPy</span>
-                <span>Scikit-learn</span>
-                <span>Data preprocessing</span>
-                <span>Feature engineering</span>
-                <span>Regression</span>
-                <span>Model evaluation</span>
-                <span>Data visualization</span>
+        <section class="skills section-shell section-pad" id="skills" aria-labelledby="skills-title">
+            <div class="section-heading"><p class="eyebrow">Technical toolkit <span class="section-index">02 / 04</span></p><h2 id="skills-title">Specific tools.<br><span>Honest foundations.</span></h2><p class="section-intro">A practical working set from shipped demos and internship work—no proficiency bars, just the tools and concepts used.</p></div>
+            <div class="skill-groups" id="skill-groups"></div>
+        </section>
+
+        <section class="experience section-pad" id="experience" aria-labelledby="experience-title">
+            <div class="section-shell">
+                <div class="section-heading experience-heading"><div><p class="eyebrow">Experience &amp; learning <span class="section-index">03 / 04</span></p><h2 id="experience-title">Learning by <span>building.</span></h2></div><p class="heading-note">Internship experience, project work, and education.</p></div>
+                <div class="timeline" id="experience-list"></div>
+                <div class="education-card" id="education-card"></div>
             </div>
         </section>
 
-        <section class="contact section-shell" id="contact">
-            <div class="contact-card">
-                <div>
-                    <p class="eyebrow">The next chapter</p>
-                    <h2>Let's build something<br><span>that matters.</span></h2>
-                    <p>Looking for a motivated early-career AI engineer? I’d be glad to connect.</p>
+        <section class="contact section-shell section-pad" id="contact" aria-labelledby="contact-title">
+            <div class="contact-layout">
+                <div class="contact-copy">
+                    <p class="eyebrow">Open to a conversation <span class="section-index">04 / 04</span></p>
+                    <h2 id="contact-title">Let’s talk about <span>good engineering.</span></h2>
+                    <p>For entry-level AI Engineer roles, project discussions, or thoughtful feedback, reach out directly.</p>
+                    <div class="contact-actions">
+                        <span class="email-value" id="contact-email"></span>
+                        <button class="copy-button" id="copy-email" type="button" disabled>Copy email</button>
+                    </div>
+                    <ul class="contact-social" id="contact-social" aria-label="Other ways to connect"></ul>
                 </div>
-                <a class="button button-light" href="https://github.com/VishwarajsinhKher100"
-                    target="_blank" rel="noopener noreferrer">Connect on GitHub <span aria-hidden="true">↗</span></a>
-                <span class="contact-decoration" aria-hidden="true">✳</span>
+                <form class="contact-form" id="contact-form" method="POST">
+                    <p class="form-heading">Send a note <span>↘</span></p>
+                    <input type="hidden" name="_subject" value="New message from your portfolio">
+                    <input class="form-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <label for="sender-name">Your name</label>
+                    <input id="sender-name" name="name" autocomplete="name" required maxlength="100" placeholder="Name">
+                    <label for="sender-email">Your email</label>
+                    <input id="sender-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+                    <label for="sender-message">Message</label>
+                    <textarea id="sender-message" name="message" rows="4" required maxlength="3000" placeholder="What would you like to discuss?"></textarea>
+                    <button class="button button-primary form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+                    <p class="form-note">FormSubmit delivers messages to this inbox. The first submission triggers a one-time confirmation email to activate delivery. Submissions may be retained for up to 30 days; please don’t include sensitive information.</p>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    <a class="email-fallback" id="email-fallback" hidden></a>
+                </form>
             </div>
         </section>
     </main>
 
     <footer class="footer">
         <div class="section-shell footer-inner">
-            <a class="brand" href="#home"><span class="brand-mark">V</span><span>Vishwarajsinh<span
-                        class="brand-period">.</span></span></a>
-            <p>AI &amp; Machine Learning Engineer</p>
-            <p class="copyright">© <span id="current-year"></span> Vishwarajsinh</p>
+            <a class="brand" href="#home"><span class="brand-mark">V</span><span>Vishwarajsinh Kher<span class="accent">.</span></span></a>
+            <p>Entry-level AI Engineer <span aria-hidden="true">·</span> <span id="current-year"></span></p>
+            <a class="back-top" href="#home">Back to top ↑</a>
         </div>
     </footer>
 </body>
-
 </html>
